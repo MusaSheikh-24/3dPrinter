@@ -55,8 +55,8 @@ export default function Navbar() {
     return (
         <header
             className={`sticky top-0 z-50 w-full bg-white/92 backdrop-blur-sm border-b transition-all duration-300 ${scrolled
-                    ? "border-border backdrop-blur-md shadow-[0_8px_24px_-12px_rgba(7,26,47,0.25)]"
-                    : "border-border/50"
+                ? "border-border backdrop-blur-md shadow-[0_8px_24px_-12px_rgba(7,26,47,0.25)]"
+                : "border-border/50"
                 }`}
         >
             <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:h-20 lg:px-8">
@@ -93,18 +93,11 @@ export default function Navbar() {
 
                 {/* Right side */}
                 <div className="flex items-center gap-2">
-                    <button
-                        type="button"
-                        aria-label="Search"
-                        className="hidden h-10 w-10 items-center justify-center rounded-full text-primary/70 transition-colors duration-200 hover:bg-surface hover:text-accent sm:inline-flex"
-                    >
-                        <Search size={18} />
-                    </button>
                     <Link href="/contact" className="btn-accent hidden lg:inline-flex">
                         Contact Us
                     </Link>
 
-                    {/* Mobile menu toggle */}
+                    {/* Mobile menu toggl */}
                     <button
                         type="button"
                         aria-label={open ? "Close menu" : "Open menu"}
@@ -138,8 +131,8 @@ export default function Navbar() {
                         ))}
                     </ul>
                     <div className="px-4 pb-6 sm:px-6">
-                        <Link href="/buy" onClick={() => setOpen(false)} className="btn-accent w-full">
-                            Buy Now
+                        <Link href="/contact" onClick={() => setOpen(false)} className="btn-accent w-full">
+                            Contact
                         </Link>
                     </div>
                 </div>

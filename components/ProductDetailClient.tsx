@@ -163,8 +163,8 @@ export default function ProductDetailClient({
                                         onClick={() => setActiveImage(i)}
                                         aria-label={`View image ${i + 1}`}
                                         className={`relative h-16 w-16 shrink-0 overflow-hidden rounded-xl border-2 bg-white transition-all duration-200 sm:h-20 sm:w-20 ${activeImage === i
-                                                ? "border-accent shadow-md"
-                                                : "border-border hover:border-accent/40 hover:scale-105"
+                                            ? "border-accent shadow-md"
+                                            : "border-border hover:border-accent/40 hover:scale-105"
                                             }`}
                                     >
                                         <Image
@@ -340,8 +340,8 @@ export default function ProductDetailClient({
                                 type="button"
                                 onClick={() => setActiveTab(tab)}
                                 className={`relative shrink-0 px-4 py-3 text-sm font-semibold transition-colors duration-200 ${activeTab === tab
-                                        ? "text-accent"
-                                        : "text-muted hover:text-primary"
+                                    ? "text-accent"
+                                    : "text-muted hover:text-primary"
                                     }`}
                             >
                                 {tab}
